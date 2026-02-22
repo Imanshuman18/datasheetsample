@@ -1,0 +1,16 @@
+part_number,prod_family,obsolete_status,pressure_range,pressure_fitting,termination,output
+PTX-1001,pressure_transducer,false,0-10 bar,1/4 NPT,DIN Connector,4-20mA
+PTX-1002,pressure_transducer,false,0-16 bar,1/4 NPT,DIN Connector,4-20mA
+PTX-1003,pressure_transducer,false,0-6 bar,1/4 NPT,Cable Gland,4-20mA
+PTX-1004,pressure_transducer,true,0-10 bar,1/2 NPT,DIN Connector,0-10V
+PTX-1005,pressure_transducer,false,0-25 bar,1/4 NPT,Cable Gland,4-20mA
+PTX-1006,pressure_transducer,false,10-20 bar,1/2 NPT,M12 Connector,4-20mA
+PTX-1007,pressure_transducer,true,0-40 bar,1/4 NPT,DIN Connector,0-10V
+PTX-1008,pressure_transducer,false,0-10 bar,1/4 BSP,M12 Connector,4-20mA
+PTX-1009,pressure_transducer,false,0-16 bar,1/4 NPT,M12 Connector,0-10V
+PTX-1010,pressure_transducer,false,0-10 bar,1/4 NPT,Cable Gland,4-20mA
+PTX-1011,pressure_transducer,false,0-60 bar,1/2 NPT,DIN Connector,4-20mA
+PTX-1012,pressure_transducer,true,5-15 bar,1/4 BSP,M12 Connector,4-20mA
+PTX-1013,pressure_transducer,false,0-6 bar,1/4 NPT,DIN Connector,4-20mA
+PTX-1014,pressure_transducer,false,0-10 bar,1/2 NPT,M12 Connector,0-10V
+PTX-1015,pressure_transducer,false,0-25 bar,1/4 BSP,Cable Gland,4-20mA
